@@ -1,0 +1,4 @@
+Piper is a lightweight and fast open-source text-to-speech system designed for local and offline voice synthesis.
+The piper1-gpl repository provides GPL-licensed voice models and tooling for generating realistic speech with low hardware requirements.
+
+It is commonly used for self-hosted AI assistants, accessibility applications, embedded systems, and privacy-focused speech synthesis workflows.
